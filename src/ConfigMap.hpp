@@ -99,7 +99,7 @@ namespace configmaps {
      * @brief Create Json representation of this ConfigMap to a Json::Value.
      * @param root The output value. (parameter gets modified!).
      */
-    virtual void dumpToJsonValue(Json::Value &root) const;
+    virtual void dumpToJsonValue(Json::Value &root) const override;
 
     // checks if the key is in the list, if not return the given default value
     template<typename T> T get(const std::string &key, const T &defaultValue) {
