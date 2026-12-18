@@ -52,7 +52,7 @@ namespace configmaps {
       item = new ConfigMap(n);
     } else {
       char error[128];
-      sprintf(error, "Could not create ConfigItem from unknown YAML::NodeType! %d", n.Type());
+      snprintf(error, 128, "Could not create ConfigItem from unknown YAML::NodeType! %d", n.Type());
       fprintf(stderr, "%s\n", error);
       throw std::runtime_error(error);
     }

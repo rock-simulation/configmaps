@@ -148,8 +148,8 @@ namespace configmaps {
 
     inline int getInt() {
       if(type != UNDEFINED_TYPE && type != INT_TYPE) {
-        char text[50];
-        sprintf(text, "ConfigAtom parsing wrong type getInt: %s - %s",
+        char text[128];
+        snprintf(text, 128, "ConfigAtom parsing wrong type getInt: %s - %s",
                 parentName.c_str(), sValue.c_str());
         throw std::runtime_error(text);
       }
@@ -162,8 +162,8 @@ namespace configmaps {
 
     inline double getDouble() {
       if(type != UNDEFINED_TYPE && type != DOUBLE_TYPE) {
-        char text[50];
-        sprintf(text, "ConfigAtom parsing wrong type getDouble: %s - %s",
+        char text[128];
+        snprintf(text, 128, "ConfigAtom parsing wrong type getDouble: %s - %s",
                 parentName.c_str(), sValue.c_str());
         throw std::runtime_error(text);
       }
@@ -174,8 +174,8 @@ namespace configmaps {
 
     inline unsigned int getUInt() {
       if(type != UNDEFINED_TYPE && type != UINT_TYPE) {
-        char text[50];
-        sprintf(text, "ConfigAtom parsing wrong type getInt: %s - %s",
+        char text[128];
+        snprintf(text, 128, "ConfigAtom parsing wrong type getInt: %s - %s",
                 parentName.c_str(), sValue.c_str());
         throw std::runtime_error(text);
       }
@@ -188,8 +188,8 @@ namespace configmaps {
 
     inline unsigned long getULong() {
       if(type != UNDEFINED_TYPE && type != ULONG_TYPE) {
-        char text[50];
-        sprintf(text, "ConfigAtom parsing wrong type getULong: %s - %s",
+        char text[128];
+        snprintf(text, 128, "ConfigAtom parsing wrong type getULong: %s - %s",
                 parentName.c_str(), sValue.c_str());
         throw std::runtime_error(text);
       }
@@ -200,8 +200,8 @@ namespace configmaps {
 
     inline std::string getString() {
       if(type != UNDEFINED_TYPE && type != STRING_TYPE) {
-        char text[50];
-        sprintf(text, "ConfigAtom parsing wrong type getString: %s - %s",
+        char text[128];
+        snprintf(text, 128, "ConfigAtom parsing wrong type getString: %s - %s",
                 parentName.c_str(), sValue.c_str());
         throw std::runtime_error(text);
       }
@@ -216,8 +216,8 @@ namespace configmaps {
 
     inline bool getBool() {
       if(type != UNDEFINED_TYPE && type != BOOL_TYPE) {
-        char text[50];
-        sprintf(text, "ConfigAtom parsing wrong type %d getBool: %s - %s",
+        char text[128];
+        snprintf(text, 128, "ConfigAtom parsing wrong type %d getBool: %s - %s",
                 type, parentName.c_str(), sValue.c_str());
         throw std::runtime_error(text);
       }
